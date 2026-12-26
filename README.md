@@ -11,7 +11,8 @@ A 1D CNN + BiLSTM trained on the ExomeBench `pathogenic_variant` task, served th
 
 <!-- SCREENSHOT SLOT: run the app, open http://localhost:8000, take a screenshot (or a short GIF) of the Overview tab,
      save it as motifix-app/docs/dashboard.png (or .gif), then replace this comment with:  ![Motifix dashboard](motifix-app/docs/dashboard.png) -->
-*Screenshot of the running dashboard: `[Add motifix-app/docs/dashboard.png]`*
+*Screenshot of the running dashboard: <img width="875" height="458" alt="image" src="https://github.com/user-attachments/assets/5218f6c7-0ffd-481d-8f86-bcb2c94ec149" />
+
 
 ## Problem and hypothesis
 
