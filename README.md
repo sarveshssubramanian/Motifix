@@ -8,7 +8,6 @@ A 1D CNN + BiLSTM trained on the ExomeBench `pathogenic_variant` task, served th
 **Live demo: https://motifix.onrender.com** (free hosting: the first visit after idle takes about a minute to wake)
 
 > Research prototype for a student project. Not a clinical or diagnostic tool.
-> Team, course and project-record details: `[Fill in from project records]`
 
 <!-- SCREENSHOT SLOT: run the app, open http://localhost:8000, take a screenshot (or a short GIF) of the Overview tab,
      save it as motifix-app/docs/dashboard.png (or .gif), then replace this comment with:  ![Motifix dashboard](motifix-app/docs/dashboard.png) -->
